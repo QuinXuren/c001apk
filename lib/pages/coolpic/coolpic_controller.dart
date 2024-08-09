@@ -12,7 +12,7 @@ class CoolpicController extends CommonController {
   final String title;
 
   @override
-  Future<LoadingState> customFetchData() {
+  Future<LoadingState> customGetData() {
     return NetworkRepo.getCoolPic(
       tag: title,
       type: type,
@@ -20,5 +20,11 @@ class CoolpicController extends CommonController {
       firstItem: firstItem,
       lastItem: lastItem,
     );
+  }
+
+  @override
+  void onInit() {
+    super.onInit();
+    onGetData();
   }
 }
