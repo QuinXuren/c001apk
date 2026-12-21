@@ -150,3 +150,18 @@ if (featureFlags.NEW_UI) {
 | GA | always on | Everyone (clean up flag!) |
 
 **Clean up flags after 2 releases** — they are technical debt.
+
+
+## 🤝 Contributing
+Read contribution guide before submitting PR. Search to avoid duplicate issues.
+## 💬 Support
+- Bug report: https://github.com/QuinXuren/c001apk/issues
+- General discussion: https://github.com/QuinXuren/c001apk/discussions
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=QuinXuren/c001apk&type=Date)](https://star-history.com/#QuinXuren/c001apk&Date)
+## 🙏 Acknowledgements
+Thanks to all contributors and dependencies.
+## ⚠️ Disclaimer
+For research purpose only. Users must comply with applicable laws.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © QuinXuren
